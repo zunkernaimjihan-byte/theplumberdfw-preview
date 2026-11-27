@@ -105,3 +105,12 @@ nav#nav .nav-call{margin-top:16px;padding:14px;border:0;border-radius:50px;text-
   nav#nav a:not(.nav-call)::after{display:block}
   nav#nav .nav-call{margin:0;padding:10px 22px;font-size:.9rem}
 }
+
+/* ===== SVG icons ===== */
+.ic{width:1.1em;height:1.1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.17em;flex-shrink:0}
+.logo .ic{width:1.3em;height:1.3em;color:var(--aqua);fill:rgba(25,181,214,.25)}
+.badge .ic{width:1em;height:1em;fill:currentColor;stroke:none;color:#ffd166}
+.icon{color:#fff}
+.icon .ic{width:28px;height:28px}
+.nav-call .ic{width:1em;height:1em}
+.float-call .ic{width:28px;height:28px}
