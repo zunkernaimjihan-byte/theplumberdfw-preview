@@ -4,9 +4,6 @@
     header.classList.toggle('scrolled',window.scrollY>40);
   });
 
-  var btn=document.querySelector('.menu-btn');
-  var nav=document.querySelector('nav');
-  if(btn){btn.addEventListener('click',function(){nav.classList.toggle('open');});}
 
   var items=document.querySelectorAll('.reveal');
   if('IntersectionObserver' in window){
@@ -32,4 +29,19 @@
     });
   },{threshold:.5});
   counters.forEach(function(c){co.observe(c);});
+})();
+
+(function(){
+  var btn=document.querySelector('.menu-btn');
+  var nav=document.getElementById('nav');
+  if(!btn||!nav)return;
+  function setOpen(o){
+    btn.classList.toggle('open',o);
+    nav.classList.toggle('open',o);
+    btn.setAttribute('aria-expanded',o);
+  }
+  btn.addEventListener('click',function(e){e.stopPropagation();setOpen(!nav.classList.contains('open'));});
+  nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setOpen(false);});});
+  document.addEventListener('click',function(e){if(!nav.contains(e.target))setOpen(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setOpen(false);});
 })();

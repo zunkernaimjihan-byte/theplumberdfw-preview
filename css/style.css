@@ -83,3 +83,25 @@ nav{display:flex}
 .grid.three{grid-template-columns:repeat(3,1fr)}
 .float-call{display:none}
 }
+
+/* ===== Header fix ===== */
+header .wrap.bar{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;position:relative}
+.logo{display:flex;align-items:center;gap:8px;font-size:1.3rem}
+.menu-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;width:44px;height:44px;padding:0;border:0;border-radius:12px;background:rgba(255,255,255,.14);cursor:pointer}
+.menu-btn i{display:block;width:22px;height:2px;background:#fff;border-radius:2px;transition:transform .3s,opacity .3s}
+.menu-btn.open i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-btn.open i:nth-child(2){opacity:0}
+.menu-btn.open i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+nav#nav{display:flex;flex-direction:column;gap:0;position:absolute;top:100%;left:0;right:0;background:rgba(6,26,48,.98);padding:6px 20px 22px;transform:translateY(-10px);opacity:0;visibility:hidden;transition:transform .3s,opacity .3s,visibility .3s}
+nav#nav.open{transform:none;opacity:1;visibility:visible}
+nav#nav a{padding:14px 4px;border-bottom:1px solid rgba(255,255,255,.1);color:#fff;font-size:1.05rem}
+nav#nav a::after{display:none}
+nav#nav a.active{color:var(--aqua)}
+nav#nav .nav-call{margin-top:16px;padding:14px;border:0;border-radius:50px;text-align:center}
+@media(min-width:900px){
+  .menu-btn{display:none}
+  nav#nav{position:static;flex-direction:row;align-items:center;gap:26px;background:none;padding:0;transform:none;opacity:1;visibility:visible}
+  nav#nav a{padding:6px 0;border:0;font-size:.95rem}
+  nav#nav a:not(.nav-call)::after{display:block}
+  nav#nav .nav-call{margin:0;padding:10px 22px;font-size:.9rem}
+}
