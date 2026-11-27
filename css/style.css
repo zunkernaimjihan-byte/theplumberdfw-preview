@@ -138,3 +138,18 @@ nav#nav .nav-call{margin-top:16px;padding:14px;border:0;border-radius:50px;text-
 .value{text-align:center}
 .value .icon{margin:0 auto 12px}
 .value h3{margin:0}
+
+/* ===== Text coupons ===== */
+button.btn{font-family:inherit}
+.cpn{flex:1 1 300px;max-width:360px;background:#fff;border:2px dashed var(--orange);border-radius:18px;padding:24px 20px 18px;text-align:center;box-shadow:0 10px 35px rgba(10,37,64,.08);display:flex;flex-direction:column;gap:12px;transition:transform .3s,box-shadow .3s}
+.cpn:hover{transform:translateY(-6px);box-shadow:0 18px 45px rgba(10,37,64,.16)}
+.cpn-top b{display:block;color:var(--navy);letter-spacing:2px;font-size:1.05rem}
+.cpn-top span{font-size:.75rem;color:var(--muted)}
+.cpn-amt{font-size:3rem;font-weight:800;line-height:1;color:var(--orange)}
+.cpn-amt small{font-size:1.1rem;font-weight:700;letter-spacing:2px}
+.cpn h3{color:var(--navy);text-transform:uppercase;font-size:1.05rem;letter-spacing:.5px}
+.cpn-note{font-size:.78rem;color:var(--muted)}
+.cpn-foot{margin-top:auto;padding-top:12px;border-top:1px dashed #cfdbe4;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:.85rem;font-weight:700;color:var(--navy)}
+.cpn-foot a{color:var(--orange)}
+.print-bar{text-align:center;margin-top:34px}
+@media print{header,.page-hero,.cta,footer,.float-call,.print-bar,.sub,.tag,section h2{display:none!important}.js .reveal{opacity:1!important;transform:none!important}.cpn{break-inside:avoid;box-shadow:none}}
